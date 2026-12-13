@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dmmbg75-del.github.io/hiveterra-3d/sitemap.xml
